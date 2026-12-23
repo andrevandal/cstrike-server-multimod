@@ -38,7 +38,7 @@ services:
       resources:
         limits:
           cpus: "4.0"
-          memory: 1024M
+          memory: 1536M
         reservations:
           cpus: "0.5"
           memory: 256M
